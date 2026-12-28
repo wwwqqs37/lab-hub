@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lab-hub · wwwqqs37 交互式科学计算与 AI 实验室矩阵</title>
+    <link rel="stylesheet" href="./styles/app.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="hero">
+        <div class="hero-top">
+          <div class="badge-row">
+            <span class="pill pill--sky">USTC · DATA SCIENCE</span>
+            <span class="pill pill--mint">ZERO DEPENDENCIES</span>
+            <span class="pill pill--gold">11 LABS + 1 GARDEN</span>
+          </div>
+          <a class="pill pill--link" href="https://github.com/wwwqqs37" target="_blank" rel="noopener noreferrer">GitHub 主页 ↗</a>
+        </div>
+        <h1>Interactive Science &amp; AI Lab Hub</h1>
+        <p class="hero-sub">
+          全部基于 <strong>纯原生 ES Modules + Canvas + TypedArray</strong> 从零手写，数值核心与界面解耦并配有 <code>node --test</code> 单元测试与三平台 CI。点击任意卡片即可在浏览器零安装体验。
+        </p>
+
+        <div class="controls">
+          <div class="filters" id="filter-buttons" role="tablist" aria-label="按学科筛选">
+            <button class="filter-btn is-active" data-cat="all" type="button">全部 (12)</button>
+            <button class="filter-btn" data-cat="ds" type="button">数据科学 &amp; ML</button>
+            <button class="filter-btn" data-cat="physics" type="button">物理 &amp; 流体光学</button>
+            <button class="filter-btn" data-cat="math" type="button">数学 &amp; 混沌 PDE</button>
+            <button class="filter-btn" data-cat="life" type="button">人工生命 &amp; 个人空间</button>
+          </div>
+          <input id="search-input" class="search" type="search" placeholder="搜索项目名、公式或算法（如 PCA / Navier / DFT）…" aria-label="搜索实验室" />
+        </div>
+      </header>
+
+      <main class="grid" id="lab-grid"></main>
+
+      <footer class="footer">
+        <span>Built by <strong>wwwqqs37</strong> · 中国科学技术大学 数据科学（DS）本科在读</span>
+        <span>
+          <a href="https://github.com/wwwqqs37/agent-evals" target="_blank" rel="noopener noreferrer">agent-evals ↗</a>
+          ·
+          <a href="https://github.com/wwwqqs37/raytracer-c" target="_blank" rel="noopener noreferrer">raytracer-c ↗</a>
+          ·
+          <a href="https://github.com/wwwqqs37/mini-git" target="_blank" rel="noopener noreferrer">mini-git ↗</a>
+        </span>
+      </footer>
+    </div>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
